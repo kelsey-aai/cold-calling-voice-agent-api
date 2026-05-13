@@ -1,0 +1,4 @@
+lead_id,first_name,prospect_name,prospect_title,prospect_company,phone,email,state,timezone
+L001,Alex,Alex Rivera,VP of Data,Acme Analytics,+15551234567,alex@acmeanalytics.io,CA,America/Los_Angeles
+L002,Jordan,Jordan Lee,Head of Engineering,Beta Software,+15552345678,jordan@betasoftware.com,NY,America/New_York
+L003,Sam,Sam Patel,Data Platform Lead,Cresco,+15553456789,sam@cresco.io,IL,America/Chicago
