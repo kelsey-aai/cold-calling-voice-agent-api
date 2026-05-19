@@ -13,6 +13,7 @@ from compliance import add_to_suppression
 
 TOOLS = [
     {
+        "type": "function",
         "name": "book_meeting",
         "description": (
             "Book a meeting with the prospect on the rep's calendar. Call "
@@ -35,6 +36,7 @@ TOOLS = [
         },
     },
     {
+        "type": "function",
         "name": "log_disposition",
         "description": "Record the outcome of the call in the CRM.",
         "parameters": {
@@ -58,6 +60,7 @@ TOOLS = [
         },
     },
     {
+        "type": "function",
         "name": "honor_dnc",
         "description": (
             "Add the prospect to the do-not-call list immediately. Call this "
@@ -74,6 +77,7 @@ TOOLS = [
         },
     },
     {
+        "type": "function",
         "name": "mark_callback",
         "description": (
             "Schedule a callback at a time the prospect requests. Use when "
